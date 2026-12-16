@@ -6,6 +6,23 @@
 
 A source-led learning website connecting architectural construction and software engineering.
 
+<!-- architech-docs-motion:v1 -->
+<p align="center"><img src=".github/architech-brand/readme-motion.svg" width="840" alt="A learning atlas. A source-led route into architecture and construction knowledge. Explore, Read, Trace."></p>
+
+A source-led route into architecture and construction knowledge.
+
+<details>
+<summary><b>Explore this project</b></summary>
+
+**Explore → Read → Trace**
+
+- [Explore](#explore)
+- [Research scope](#research-scope)
+- [Rights](#rights)
+
+</details>
+<!-- /architech-docs-motion:v1 -->
+
 ## Explore
 
 - 15 landmark buildings across five architectural practices
